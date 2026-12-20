@@ -262,6 +262,8 @@ Results from the Likes regression (11,149 posts, R² = 0.554). Each effect holds
 
 The Comments model explained only 15% of the variation (R² = 0.150), so commenting is much harder to predict than liking.
 
+---
+
 ## Recommendations
 
 - **Use fewer hashtags and mentions.** Each extra one was linked to fewer likes.
