@@ -246,6 +246,31 @@ The analysis identified several important drivers of Instagram engagement.
 - Posting time contributes to engagement performance.
 - Different content characteristics influence Likes and Comments differently.
 
+Results from the Likes regression (11,149 posts, R² = 0.554). Each effect holds the other factors constant and is statistically significant (p < 0.05).
+
+| Factor | Effect on likes |
+|---|---|
+| Followers | About **36 more likes per 1,000 followers** |
+| Accounts followed | About **221 fewer likes per 1,000 accounts followed** |
+| Hashtags | About **36 fewer likes per extra hashtag** |
+| Mentions | About **60 fewer likes per extra mention** |
+| People in photo | About **32 more likes per extra person** |
+| Question marks in caption | About **33 more likes per question** |
+| Posting at night | About **187 more likes** than afternoon posts |
+| Posting in the morning | About **264 fewer likes** than afternoon posts |
+| Posting on Wednesday | About **239 more likes** than Friday posts |
+
+The Comments model explained only 15% of the variation (R² = 0.150), so commenting is much harder to predict than liking.
+
+## Recommendations
+
+- **Use fewer hashtags and mentions.** Each extra one was linked to fewer likes.
+- **Feature people in photos.** Posts with more people drew more likes.
+- **Ask questions in captions.** Questions were linked to more likes.
+- **Post at night or midweek, not in the morning.**
+
+*These are associations from observational data, not proof of cause.*
+
 ---
 
 # 🚀 Future Improvements
