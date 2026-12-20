@@ -238,14 +238,6 @@ The Likes model explained approximately **55%** of the variation in engagement, 
 
 # 💡 Key Findings
 
-The analysis identified several important drivers of Instagram engagement.
-
-- Larger follower counts significantly increase Likes and Comments.
-- Caption characteristics influence engagement.
-- Posts featuring people generally perform better.
-- Posting time contributes to engagement performance.
-- Different content characteristics influence Likes and Comments differently.
-
 Results from the Likes regression (11,149 posts, R² = 0.554). Each effect holds the other factors constant and is statistically significant (p < 0.05).
 
 | Factor | Effect on likes |
